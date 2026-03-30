@@ -1,0 +1,633 @@
+.review-page {
+  background:  #f3f5f5;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: auto;
+  min-height: 100%;
+  overflow-y: auto;
+}
+.review-header {
+  display: flex;
+  align-items: center;
+  padding: 15px 20px;
+  border-bottom: 1px solid #eee;
+  position: sticky;   /* <-- sticky instead of fixed */
+  top: 0;
+  background-color:  #0b3c49;
+  z-index: 999;
+}
+html, body {
+  overflow-y: auto;
+  scrollbar-width: none;   /* Firefox */
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;           /* Chrome, Edge */
+}
+
+.review-title {
+  margin: 0 auto;
+  font-size: 20px;
+  font-weight: 600;
+  color: #e5e7eb;
+}
+
+.back-button {
+  background:  #224d59;
+  color: #e3e4e7;
+  padding: 6px 16px;
+  border-radius: 20px;
+  border: 1px solid  #224d59;
+  font-weight: 500;
+}
+
+
+.back-button:hover {
+  text-decoration: underline;
+}
+
+
+.review-container {
+  display: flex;
+  gap: 10px;
+  padding: 30px;
+  max-width: 1400px; 
+  margin: 0 auto;      
+  
+}
+
+.review-left {
+  flex: 2;
+}
+
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 22px;
+  margin-bottom: 20px;
+  border: 1px solid #e5e7eb;
+  text-align: left;   /* ✅ ADD THIS */
+}
+
+
+.section-title {
+  margin-bottom: 18px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Flight */
+.airline-name {
+  font-weight: 600;
+  margin-bottom: 15px;
+  display: block;
+}
+
+.segment-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.segment-side {
+  width: 30%;
+}
+
+.segment-side.right {
+  text-align: right;
+}
+.time {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.airport {
+  font-size: 14px;
+  color: #555;
+}
+
+.segment-center {
+  width: 40%;
+  text-align: center;
+}
+
+.duration {
+  font-size: 14px;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.line-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.line {
+  width: 100px;
+  height: 2px;
+  background:#6b676d;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  background:#6b676d;
+  border-radius: 50%;
+}
+
+.baggage-info {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #666;
+  border-top: 1px solid #eee;
+  padding-top: 10px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.form-grid input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.gst-container {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;  
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 0px;
+  
+}
+
+.checkbox-row input {
+  margin: 0;
+}
+
+/* Addons */
+.addon-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.addon-row button {
+  padding: 6px 14px;
+  border: none;
+  background: #6b676d;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+
+
+.confirm-btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 14px;
+  border: none;
+  background: #00a8e8;
+  color: white;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.segment-wrapper {
+  border-bottom: 1px solid #eee;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+}
+
+.airport-code {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.airport-name {
+  font-size: 13px;
+  color: #555;
+}
+
+.terminal {
+  font-size: 12px;
+  color: #777;
+}
+
+.seat-info {
+  font-size: 13px;
+  color: red;
+}
+
+.layover {
+  background: #f3f4f6;
+  padding: 6px 10px;
+  font-size: 13px;
+  border-radius: 6px;
+  margin-top: 8px;
+}
+.route-heading {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.airline-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.airline-logo {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.airline-title {
+  font-size: 16px;
+  font-weight: 500;
+}
+.review-right {
+  flex: 1;
+}
+
+.fare-card {
+  background:white;
+  padding: 20px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.fare-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.fare-route {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 10px;
+}
+
+.fare-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 15px;
+}
+
+.fare-total {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.total-price {
+  color: #0aa3d6;
+  font-size: 22px;
+}
+
+.payment-section {
+  margin-top: 15px;
+}
+
+.payment-dropdown {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.fare-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.book-btn,
+.hold-btn {
+  padding: 10px 20px;
+  border: none;
+  background: #0aa3d6;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.hold-btn {
+  background: #0aa3d6;
+}
+.book-btn:hover,
+.hold-btn:hover {
+  opacity: 0.9;
+}
+.route-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.route-heading {
+  font-size: 18px;
+  font-weight: 600;
+}
+.travel-date {
+  font-size: 14px;
+  color: #666;
+}
+.travel-date {
+  font-size: 14px;
+  font-weight: 500;
+  color: #444;
+}
+.layover-box {
+  background: #f3f4f6;
+  padding: 8px 12px;
+  font-size: 13px;
+  border-radius: 6px;
+  margin: 10px 0;
+  text-align: center;
+  font-weight: 500;
+}
+.baggage-selection {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.confirm-btn-small {
+  background: #0aa3d6;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.clear-btn-small {
+  background: #999;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.selected-addon {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #0aa3d6;
+  font-weight: 500;
+}
+.baggage-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr 2fr;
+  font-weight: 600;
+  padding: 10px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.baggage-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 2fr;
+  align-items: center;
+  padding: 15px 0;
+}
+
+.baggage-col {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.baggage-dropdown {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.baggage-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.confirm-btn-small {
+  background: #0aa3d6;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.clear-btn-small {
+  background: #999;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.custom-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  width: 400px;
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+.error {
+  color: red;
+  font-size: 12px;
+  min-height: 16px;   
+  margin-top: 3px;
+}
+.input-group {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.error-input {
+  border: 1px solid red;
+}
+.error-text {
+  position: absolute;
+  bottom: -16px;
+  font-size: 11px;
+  color: red;
+}
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.modal-content {
+  background: white;
+  width: 80%;
+  max-height: 90vh;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.modal-body {
+  padding: 20px;
+  overflow-y: auto;
+}
+.modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 15px 20px;
+  border-top: 1px solid #eee;
+  background: #f9f9f9;
+}
+.btn-close {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #ccc;
+  cursor: pointer;
+}
+
+.btn-continue {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #0d6efd;   
+  color: white;
+  cursor: pointer;
+}
+.confirm-btn-small,
+.clear-btn-small {
+  transition: all 0.2s ease;
+}
+.confirm-btn-small:hover {
+  background: #075f82;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+.clear-btn-small:hover {
+  background: #504a4a;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+.confirm-btn-small:active,
+.clear-btn-small:active {
+  transform: scale(0.95);
+  box-shadow: none;
+}
+.input-group {
+  display: flex;
+  flex-direction: column;
+  width: 100%; 
+}
+
+.input-group input,
+.input-group select {
+  width: 100%; 
+  box-sizing: border-box; 
+}
+.review-container {
+  display: flex;
+  gap: 10px;
+  max-width: 1400px;
+  margin: 0 auto;
+  height: calc(100vh - 100px); 
+}
+
+.review-left {
+  flex: 2;
+  overflow-y: auto;   
+  padding-right: 10px;
+}
+.review-left {
+  flex: 2;
+  overflow-y: auto;   
+  padding-right: 10px;
+
+  scrollbar-width: none;
+}
+
+.review-left::-webkit-scrollbar {
+  display: none;  
+}
+.flight-row{
+display:flex;
+gap:20px;
+margin-bottom:20px;
+}
+
+.flight-row .flight-card{
+flex:1;
+}
+.flight-date {
+  margin-left: 15px;
+  font-size: 13px;
+  color: #555;
+}

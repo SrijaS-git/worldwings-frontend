@@ -1,0 +1,255 @@
+* 
+{
+  box-sizing: border-box;
+  font-family: "Poppins", "Segoe UI", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+.navbar {
+  position: sticky; /* or fixed */
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+.page-content {
+  margin-top: 70px; /* height of navbar */
+  padding: 0px;
+  min-height: calc(100vh - 70px);
+  background-color: #f9fbfc;
+}
+html, body {
+  height: 100%;
+  overflow: hidden;
+}
+/* Main Background - Deep Teal Gradient */
+.login-container {
+  display: flex;
+  height: 100vh;
+  background: linear-gradient(135deg, #0f4c5c, #0b3c49, #082f3a);
+}
+
+/* LEFT PANEL */
+.login-left {
+  flex: 1;
+  color: white;
+  padding: 100px 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+}
+
+/* Subtle airplane watermark */
+/* MAIN BIG AIRPLANE SHADOW */
+.login-left::after {
+  content: "✈";
+  position: absolute;
+  font-size: 300px;
+  bottom: 8%;
+  right: 5%;
+  opacity: 0.05;
+  transform: rotate(-25deg);
+  filter: blur(1px);
+  pointer-events: none;
+}
+
+/* SECOND SMALL AIRPLANE SHADOW */
+.login-left::before {
+  content: "✈";
+  position: absolute;
+  font-size: 140px;
+  top: 12%;
+  left: 10%;
+  opacity: 0.04;
+  transform: rotate(20deg);
+  pointer-events: none;
+}
+
+/* Heading */
+.login-left h1 {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+/* Paragraph */
+.login-left p {
+  font-size: 17px;
+  margin-bottom: 45px;
+  opacity: 0.9;
+  line-height: 1.6;
+}
+
+/* REGISTER BUTTON */
+.register-btn {
+  background: white;
+  color: #0f4c5c;
+  border: none;
+  padding: 14px 40px;
+  font-size: 15px;
+  border-radius: 40px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+
+.register-btn:hover {
+  transform: translateY(-4px);
+  background: #f4f4f4;
+}
+
+/* RIGHT PANEL */
+.login-right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f4f7f8;
+}
+
+/* LOGIN CARD */
+.login-card {
+  width: 420px;
+  padding: 50px;
+  border-radius: 20px;
+  background: white;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.15);
+  transition: 0.3s ease;
+}
+
+.login-card:hover {
+  transform: translateY(-6px);
+}
+
+/* TITLE */
+.login-card h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 23px;
+  font-weight: 700;
+  color: #0f4c5c;
+  letter-spacing: 1px;
+}
+
+/* LABEL */
+.login-card label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #444;
+}
+
+/* INPUT */
+.login-card input {
+  width: 100%;
+  padding: 13px;
+  margin: 10px 0 22px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.login-card input:focus {
+  outline: none;
+  border-color: #0f4c5c;
+  box-shadow: 0 0 0 3px rgba(15, 76, 92, 0.2);
+}
+
+/* LOGIN BUTTON */
+.login-btn {
+  width: 100%;
+  background: #0f4c5c;
+  color: white;
+  padding: 13px;
+  border: none;
+  border-radius: 40px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.login-btn:hover {
+  background: #0b3c49;
+  transform: translateY(-3px);
+}
+
+/* ERROR */
+.error {
+  color: #d63031;
+  text-align: center;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* FOOTER */
+.login-footer {
+  margin-top: 20px;
+  text-align: right;
+  color: #0f4c5c;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.login-footer span:hover {
+  text-decoration: underline;
+}
+.login-left::after {
+  content: "✈";
+  position: absolute;
+  font-size: 260px;
+  bottom: 10%;
+  right: 5%;
+  opacity: 0.04;
+  transform: rotate(-25deg);
+  filter: blur(1px);
+  pointer-events: none;
+}
+.login-container::before {
+  content: "";
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(255,255,255,0.08), transparent 70%);
+  top: -200px;
+  right: -200px;
+}
+
+.login-card {
+  border: 1px solid rgba(15, 76, 92, 0.1);
+}
+/* Logo in top-right corner of right panel */
+.login-right {
+  position: relative; /* make this container relative for absolute positioning */
+}
+
+/* Make login-card relative to position logo inside it */
+.login-card {
+  position: relative;
+  padding: 40px 20px 20px 20px; /* extra top padding for logo */
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Logo inside card at top-right corner */
+.card-logo {
+  position: absolute;
+  top: 0px;       /* very small distance from top */
+  right: 0px;     /* very small distance from right */
+  width: 130px;   /* keep your size */
+  height: auto;
+  background: transparent; 
+  cursor: pointer;
+  z-index: 100;    
+  transition: transform 0.3s;
+}
+
+
+
+.login-logo:hover {
+  transform: scale(1.1); /* small hover effect */
+}
